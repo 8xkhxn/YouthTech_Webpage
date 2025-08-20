@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>M-Tech Production & Marketing</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-gray-100 text-gray-800 flex flex-col min-h-screen">
+    <header class="bg-white/80 backdrop-blur-md shadow-sm sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center space-x-3">
+                <div class="bg-blue-600 text-white p-2 rounded-lg shadow-md">
+                    <svg class="h-6 w-6" viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M12,3L1,9L12,15L23,9L12,3M5,13.18V17.18L12,21L19,17.18V13.18L12,17L5,13.18Z" />
+                    </svg>
+                </div>
+                <h1 class="text-xl font-bold text-gray-900">M-Tech Production</h1>
+            </div>
+            <div class="hidden md:flex items-center space-x-8 font-medium text-gray-600">
+                <a class="nav-link active" onclick="showPage('home')">Home</a>
+                <a class="nav-link" onclick="showPage('services')">Services</a>
+                <a class="nav-link" onclick="showPage('courses')">Courses</a>
+                <a class="nav-link" onclick="showPage('reviews')">Reviews</a>
+                <a class="nav-link" onclick="showPage('about')">About Us</a>
+                <a class="nav-link" onclick="showPage('contact')">Contact</a>
+            </div>
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-gray-800 focus:outline-none">
+                    <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                </button>
+            </div>
+        </nav>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 space-y-2">
+            <a class="block nav-link active text-center" onclick="showPage('home')">Home</a>
+            <a class="block nav-link text-center" onclick="showPage('services')">Services</a>
+            <a class="block nav-link text-center" onclick="showPage('courses')">Courses</a>
+            <a class="block nav-link text-center" onclick="showPage('reviews')">Reviews</a>
+            <a class="block nav-link text-center" onclick="showPage('about')">About Us</a>
+            <a class="block nav-link text-center" onclick="showPage('contact')">Contact</a>
+        </div>
+    </header>
+    <main class="container mx-auto px-6 py-12 md:py-20 flex-grow">
+        <div id="home" class="page active">
+            <section class="text-center py-16 md:py-24">
+                <h2 class="text-4xl md:text-6xl font-extrabold text-gray-900 leading-tight">
+                    <span class="text-blue-600">M-Tech</span> Production & Marketing
+                </h2>
+                <p class="mt-4 text-xl text-gray-600 font-medium">"We Grow Your Business"</p>
+                <p class="max-w-3xl mx-auto mt-4 text-lg text-gray-500">We provide expert marketing, web design, and job training services. Let us help you build your business and boost your skills for a successful future.</p>
+                <div class="mt-10 flex flex-col sm:flex-row justify-center items-center gap-4">
+                    <a onclick="showPage('services')" class="w-full sm:w-auto bg-blue-600 text-white font-semibold px-8 py-3 rounded-lg shadow-lg hover:bg-blue-700 cursor-pointer transition-transform transform hover:scale-105">View Our Services</a>
+                    <a onclick="showPage('courses')" class="w-full sm:w-auto bg-white text-blue-600 font-semibold px-8 py-3 rounded-lg shadow-lg border border-gray-200 hover:bg-gray-50 cursor-pointer transition-transform transform hover:scale-105">Explore Courses</a>
+                </div>
+            </section>
+        </div>
+        <div id="services" class="page">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Services Offered</h2>
+            <div class="max-w-7xl mx-auto">
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover"><h4 class="font-semibold text-lg text-blue-600">Brand Identity Development</h4></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover"><h4 class="font-semibold text-lg text-blue-600">Advanced SEO & SEM</h4></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover"><h4 class="font-semibold text-lg text-blue-600">Mobile App UI Prototypes</h4></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover"><h4 class="font-semibold text-lg text-blue-600">Web Application Development</h4></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover"><h4 class="font-semibold text-lg text-blue-600">Corporate Training Programs</h4></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover"><h4 class="font-semibold text-lg text-blue-600">Large Scale Video Productions</h4></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover"><h4 class="font-semibold text-lg text-blue-600">Marketing Automation</h4></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover"><h4 class="font-semibold text-lg text-blue-600">Data Visualization Dashboards</h4></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover"><h4 class="font-semibold text-lg text-blue-600">Professional Live Streaming</h4></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover"><h4 class="font-semibold text-lg text-blue-600">Advanced Cybersecurity</h4></div>
+                </div>
+            </div>
+        </div>
+        <div id="courses" class="page">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Courses Offered</h2>
+            <p class="text-center text-gray-600 mb-12 max-w-2xl mx-auto">Join us to learn valuable new skills. Our courses are practical, up-to-date, and open to everyone.</p>
+            <div class="max-w-7xl mx-auto">
+                <h3 class="text-2xl font-bold text-gray-800 mb-6">Basic & Professional Courses</h3>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Graphic Designing</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Video Editing & Animation</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">MS Office Essentials</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Web Development (HTML, CSS, JS)</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Digital Marketing</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Social Media Management</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">E-Commerce Store Management</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Content Writing</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">WordPress Development</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Computer Basics & IT Literacy</span></div>
+                </div>
+                <h3 class="text-2xl font-bold text-gray-800 mt-12 mb-6">Advanced & Specialized Courses</h3>
+                <div class="grid sm:grid-cols-2 lg:grid-cols-3 xl:grid-cols-4 gap-6">
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">UI/UX Design Mastery</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Advanced Video Production</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Full-Stack Web Development</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Search Engine Optimization (SEO)</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Advanced Digital Marketing</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Motion Graphics</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Cybersecurity Fundamentals</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Python Programming</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Data Analytics with Excel & Power BI</span></div>
+                    <div class="bg-white p-5 rounded-xl shadow-md card-hover text-center"><span class="font-semibold text-lg text-blue-600">Professional Presentation Design</span></div>
+                </div>
+            </div>
+        </div>
+        <div id="reviews" class="page">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">What People Are Saying</h2>
+            <div class="grid md:grid-cols-2 gap-8 max-w-5xl mx-auto">
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <p class="text-gray-600 italic text-lg">"The Web Development course was fantastic! The instructors were experts and the hands-on projects gave me the confidence I needed to start my career. Highly recommended!"</p>
+                    <p class="font-bold text-gray-900 mt-6">- Ali Khan, Student</p>
+                </div>
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <p class="text-gray-600 italic text-lg">"M-Tech handled our company's digital marketing, and the results were phenomenal. Our online presence has grown significantly, and we've seen a real increase in customers."</p>
+                    <p class="font-bold text-gray-900 mt-6">- Fatima Ahmed, Business Owner</p>
+                </div>
+            </div>
+        </div>
+        <div id="about" class="page">
+             <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">About M-Tech</h2>
+             <div class="bg-white p-10 rounded-xl shadow-lg max-w-4xl mx-auto text-center">
+                <p class="text-2xl font-semibold text-blue-600 mb-4">"We Grow Your Business"</p>
+                <p class="text-gray-600 text-lg leading-relaxed">At M-Tech, we are dedicated to helping businesses and individuals thrive using modern technology and expert-led training. Our mission is to provide top-quality services that build a strong online presence, while our courses equip students with the practical skills needed for today's competitive job market.</p>
+             </div>
+        </div>
+        <div id="contact" class="page">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">Contact Us</h2>
+            <div class="bg-white p-10 rounded-xl shadow-lg max-w-2xl mx-auto text-center">
+                <h3 class="text-2xl font-bold mb-6 text-gray-900">Get in Touch</h3>
+                <p class="text-2xl font-semibold text-blue-600 mb-4"><a href="tel:03362222480" class="hover:underline">0336-2222480</a></p>
+                <p class="text-gray-600 text-lg">Near Main Bazar, Saqib Sweet, Street 2, Mohallah Malik Pura</p>
+            </div>
+        </div>
+    </main>
+    <footer class="bg-gray-900 text-white">
+        <div class="container mx-auto px-6 py-8 text-center">
+            <p class="font-semibold text-lg">M-Tech Production & Marketing</p>
+            <p class="text-gray-400 mt-2">&copy; 2024. All Rights Reserved.</p>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
